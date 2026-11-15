@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-electron/
+release/
+.env
+*.log
+.DS_Store
+
+# Local tools and development backups
+.tools/
+
+# Python cache
+__pycache__/
+*.pyc
+# Local acceptance vault snapshots
+acceptance-evidence/accepted/

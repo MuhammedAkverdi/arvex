@@ -1,0 +1,639 @@
+{
+  "sha256": "58b773268d064e118ea12b7d9727353e1561cbb6d75dab8b2433d7dd8019de74",
+  "bytes": 11026996,
+  "triangles": 81610,
+  "vertices": 52060,
+  "primitives": 51,
+  "bones": [
+    "DEF_Body",
+    "DEF_UpperBody",
+    "DEF_UpperArm_L",
+    "DEF_Forearm_L",
+    "DEF_Hand_L",
+    "DEF_Eye_L",
+    "DEF_Brow_L",
+    "DEF_UpperArm_R",
+    "DEF_Forearm_R",
+    "DEF_Hand_R",
+    "DEF_Eye_R",
+    "DEF_Brow_R",
+    "DEF_Leaf_Master",
+    "DEF_Leaf_A",
+    "DEF_Leaf_B",
+    "DEF_Leaf_C",
+    "DEF_Leaf_D",
+    "DEF_Thigh_L",
+    "DEF_Shin_L",
+    "DEF_Foot_L",
+    "DEF_Thigh_R",
+    "DEF_Shin_R",
+    "DEF_Foot_R"
+  ],
+  "animations": [
+    {
+      "name": "ARVEX_Acknowledge",
+      "duration": 0.7999999523162842,
+      "channels": 69,
+      "paths": [
+        "translation",
+        "rotation",
+        "scale"
+      ]
+    },
+    {
+      "name": "ARVEX_Idle",
+      "duration": 8,
+      "channels": 69,
+      "paths": [
+        "translation",
+        "rotation",
+        "scale"
+      ]
+    },
+    {
+      "name": "ARVEX_Listening",
+      "duration": 4,
+      "channels": 69,
+      "paths": [
+        "translation",
+        "rotation",
+        "scale"
+      ]
+    },
+    {
+      "name": "ARVEX_SpeakingBase",
+      "duration": 3,
+      "channels": 69,
+      "paths": [
+        "translation",
+        "rotation",
+        "scale"
+      ]
+    },
+    {
+      "name": "ARVEX_Thinking",
+      "duration": 5,
+      "channels": 69,
+      "paths": [
+        "translation",
+        "rotation",
+        "scale"
+      ]
+    },
+    {
+      "name": "ARVEX_BlinkDouble",
+      "duration": 0.5999999642372131,
+      "channels": 20,
+      "paths": [
+        "weights"
+      ]
+    },
+    {
+      "name": "ARVEX_BlinkSingle",
+      "duration": 0.20000000298023224,
+      "channels": 20,
+      "paths": [
+        "weights"
+      ]
+    }
+  ],
+  "morphNames": [
+    "blink_L",
+    "blink_R",
+    "blink_both",
+    "mouth_open",
+    "mouth_smile",
+    "mouth_frown",
+    "mouth_wide",
+    "mouth_narrow",
+    "brow_up_L",
+    "brow_up_R",
+    "brow_down_L",
+    "brow_down_R",
+    "cheek_up",
+    "viseme_sil",
+    "viseme_A",
+    "viseme_E",
+    "viseme_I",
+    "viseme_O",
+    "viseme_U",
+    "viseme_MBP",
+    "viseme_FV",
+    "viseme_L",
+    "viseme_SZ",
+    "viseme_CH",
+    "blink_recede",
+    "blink_cover"
+  ],
+  "materialCount": 12,
+  "textureCount": 11,
+  "images": [
+    {
+      "name": "arvex_body_normal",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 2366252
+    },
+    {
+      "name": "arvex_body_basecolor",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 397005
+    },
+    {
+      "name": "arvex_body_roughness",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 498511
+    },
+    {
+      "name": "arvex_leaf_normal",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 263104
+    },
+    {
+      "name": "arvex_leaf_basecolor",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 176496
+    },
+    {
+      "name": "arvex_leaf_roughness",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 96918
+    },
+    {
+      "name": "arvex_eye_normal",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 43868
+    },
+    {
+      "name": "arvex_eye_basecolor",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 522112
+    },
+    {
+      "name": "arvex_eye_roughness",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 101307
+    },
+    {
+      "name": "arvex_seed_basecolor",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 46276
+    },
+    {
+      "name": "arvex_seed_roughness",
+      "width": 256,
+      "height": 256,
+      "pngBytes": 9276
+    }
+  ],
+  "rgba8MipTextureMiB": 69.66666666666666,
+  "structure": [
+    {
+      "name": "Mesh",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Mesh.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Mesh.002",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "mouth_open",
+        "mouth_smile",
+        "mouth_frown",
+        "mouth_wide",
+        "mouth_narrow",
+        "brow_up_L",
+        "brow_up_R",
+        "brow_down_L",
+        "brow_down_R",
+        "cheek_up",
+        "viseme_sil",
+        "viseme_A",
+        "viseme_E",
+        "viseme_I",
+        "viseme_O",
+        "viseme_U",
+        "viseme_MBP",
+        "viseme_FV",
+        "viseme_L",
+        "viseme_SZ",
+        "viseme_CH"
+      ]
+    },
+    {
+      "name": "Brow_L__CURVE__REFINED.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "mouth_open",
+        "mouth_smile",
+        "mouth_frown",
+        "mouth_wide",
+        "mouth_narrow",
+        "brow_up_L",
+        "brow_up_R",
+        "brow_down_L",
+        "brow_down_R",
+        "cheek_up",
+        "viseme_sil",
+        "viseme_A",
+        "viseme_E",
+        "viseme_I",
+        "viseme_O",
+        "viseme_U",
+        "viseme_MBP",
+        "viseme_FV",
+        "viseme_L",
+        "viseme_SZ",
+        "viseme_CH"
+      ]
+    },
+    {
+      "name": "Brow_R__CURVE__REFINED.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "mouth_open",
+        "mouth_smile",
+        "mouth_frown",
+        "mouth_wide",
+        "mouth_narrow",
+        "brow_up_L",
+        "brow_up_R",
+        "brow_down_L",
+        "brow_down_R",
+        "cheek_up",
+        "viseme_sil",
+        "viseme_A",
+        "viseme_E",
+        "viseme_I",
+        "viseme_O",
+        "viseme_U",
+        "viseme_MBP",
+        "viseme_FV",
+        "viseme_L",
+        "viseme_SZ",
+        "viseme_CH"
+      ]
+    },
+    {
+      "name": "Catchlight_L__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Catchlight_R__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Catchlight_Small_L__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Catchlight_Small_R__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "CrownLeaf_01__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_02__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_03__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_04__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_05__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_06__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_07__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_08__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_09__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_10__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_11__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "CrownLeaf_12__MESH__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Eye_L__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Eye_R__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Eyelid_Crease_L_Mesh.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Eyelid_Crease_R_Mesh.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Eyelid_L_Mesh.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both"
+      ]
+    },
+    {
+      "name": "Eyelid_Lower_L_Mesh.001",
+      "primitives": 2,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_cover"
+      ]
+    },
+    {
+      "name": "Eyelid_Lower_R_Mesh.001",
+      "primitives": 2,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_cover"
+      ]
+    },
+    {
+      "name": "Eyelid_R_Mesh.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both"
+      ]
+    },
+    {
+      "name": "Eyelid_Trim_L__CURVE__REFINED.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Eyelid_Trim_R__CURVE__REFINED.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Eyelid_Upper_L_Mesh.001",
+      "primitives": 2,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_cover"
+      ]
+    },
+    {
+      "name": "Eyelid_Upper_R_Mesh.001",
+      "primitives": 2,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_cover"
+      ]
+    },
+    {
+      "name": "Foot_L__MESH.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Foot_R__MESH.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Hand_L__MESH__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Hand_R__MESH__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Iris_L__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Iris_R__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Leaf_Crown_Base__MESH.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Leaf_Ribs__CURVE__REFINED__REFINED.001",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Mesh.003",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Mesh.004",
+      "primitives": 1,
+      "targets": []
+    },
+    {
+      "name": "Mouth__MESH__REFINED.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "mouth_open",
+        "mouth_smile",
+        "mouth_frown",
+        "mouth_wide",
+        "mouth_narrow",
+        "brow_up_L",
+        "brow_up_R",
+        "brow_down_L",
+        "brow_down_R",
+        "cheek_up",
+        "viseme_sil",
+        "viseme_A",
+        "viseme_E",
+        "viseme_I",
+        "viseme_O",
+        "viseme_U",
+        "viseme_MBP",
+        "viseme_FV",
+        "viseme_L",
+        "viseme_SZ",
+        "viseme_CH"
+      ]
+    },
+    {
+      "name": "Pupil_L__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Pupil_R__MESH.001",
+      "primitives": 1,
+      "targets": [
+        "blink_L",
+        "blink_R",
+        "blink_both",
+        "blink_recede"
+      ]
+    },
+    {
+      "name": "Seeds__MESH.001",
+      "primitives": 1,
+      "targets": []
+    }
+  ],
+  "issues": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 30
+  }
+}

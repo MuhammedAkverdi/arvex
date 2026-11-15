@@ -1,0 +1,82 @@
+{
+  "name": "arvex",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ARVEX desktop AI companion",
+  "main": "dist-electron/electron/main.js",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run clean && vite build && tsc -p tsconfig.electron.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.electron.json",
+    "lint": "eslint src electron shared scripts vite.config.mts eslint.config.mjs",
+    "test": "node --test tests/brainRouter.test.cjs tests/memory.test.cjs tests/memoryM3Compiler.test.cjs tests/memoryM32.test.cjs tests/memoryM33.test.cjs tests/memoryM4RulesHealth.test.cjs tests/memoryM41RulePersistence.test.cjs tests/memoryM42TurnFinalization.test.cjs tests/memoryM43ExplicitRuleRouter.test.cjs tests/memoryM5Acceptance.test.cjs tests/memoryM51Regression.test.cjs tests/memoryM52Regression.test.cjs tests/memoryExplicitProject.test.cjs tests/memoryReliability.test.cjs tests/memoryTombstonePrivacy.test.cjs tests/liveAudioRecovery.test.cjs tests/languageMode.test.cjs tests/mascot3d.test.cjs tests/actionCore.test.cjs tests/actionLiveConfirmation.test.cjs tests/actionMemoryContamination.test.cjs tests/windowsBridge.test.cjs tests/windowsBridgeActions.test.cjs tests/windowsUiRead.test.cjs tests/windowsUiAct.test.cjs tests/whatsappRead.test.cjs tests/whatsappConversationInspect.test.cjs tests/whatsappMarkerInspect.test.cjs tests/whatsappUiaRead.test.cjs tests/whatsappWrite.test.cjs",
+    "windows:probe": "tsc -p tsconfig.electron.json && node scripts/windowsProbe.cjs",
+    "windows:actions-probe": "tsc -p tsconfig.electron.json && node scripts/windowsActionsProbe.cjs",
+    "windows:ui-read-probe": "tsc -p tsconfig.electron.json && node scripts/windowsUiReadProbe.cjs",
+    "windows:ui-act-probe": "tsc -p tsconfig.electron.json && node scripts/windowsUiActProbe.cjs",
+    "whatsapp:inspect": "tsc -p tsconfig.electron.json && node scripts/whatsappInspect.cjs",
+    "whatsapp:inspect-conversation": "tsc -p tsconfig.electron.json && node scripts/whatsappInspectConversation.cjs",
+    "whatsapp:inspect-markers": "tsc -p tsconfig.electron.json && node scripts/whatsappInspectMarkers.cjs",
+    "whatsapp:uia-probe": "tsc -p tsconfig.electron.json && node scripts/whatsappUiaReadProbe.cjs",
+    "whatsapp:send-probe": "tsc -p tsconfig.electron.json && node scripts/whatsappSendProbe.cjs",
+    "whatsapp:read-probe": "tsc -p tsconfig.electron.json && node scripts/whatsappReadProbe.cjs",
+    "test:memory-vertex": "node tests/memoryVertexProbe.cjs",
+    "test:memory-m2": "node tests/memoryM2DailyProbe.cjs",
+    "memory:compile": "node scripts/memoryCompile.cjs",
+    "memory:doctor": "node scripts/memoryDoctor.cjs",
+    "memory:repair-correction": "node scripts/memoryRepairCorrection.cjs",
+    "test:memory-m3": "node tests/memoryM3CompilerProbe.cjs",
+    "test:live-shutdown": "node tests/liveShutdownProbe.cjs",
+    "validate:3d": "node scripts/validate_arvex_glb.mjs",
+    "clean": "node scripts/clean.mjs",
+    "package:win": "npm run build && electron-builder --win nsis"
+  },
+  "dependencies": {
+    "@google/genai": "2.22.0",
+    "@react-three/fiber": "9.4.0",
+    "dotenv": "17.2.2",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "three": "0.186.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.35.0",
+    "@types/node": "24.7.2",
+    "@types/react": "19.1.16",
+    "@types/react-dom": "19.1.9",
+    "@types/three": "0.186.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "electron": "44.4.1",
+    "electron-builder": "26.0.20",
+    "eslint": "9.35.0",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "eslint-plugin-react-refresh": "0.4.22",
+    "globals": "16.4.0",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.46.1",
+    "vite": "8.3.0"
+  },
+  "build": {
+    "appId": "com.arvex.companion",
+    "productName": "ARVEX",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

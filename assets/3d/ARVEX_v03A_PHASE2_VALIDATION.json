@@ -1,0 +1,252 @@
+{
+  "Blender_only_character_features": [],
+  "UV_intentional_sharing": [
+    "L/R sclera/iris and occluded rear-shell projections share eye-atlas tiles",
+    "107 seeds share one canonical spherical tile"
+  ],
+  "UV_leaves": {
+    "atlas_border_pixels": 24,
+    "eight_pixel_padding_conflicts": 0,
+    "interior_overlap_pixels": 0,
+    "island_count": 49,
+    "numerical_shared_edge_hits": 0,
+    "occupied_percent": 34.1,
+    "overlap_examples": [],
+    "resolution": 1024,
+    "texel_density_px_per_blender_unit": {
+      "max": 234.19,
+      "median": 228.48,
+      "min": 225.27
+    }
+  },
+  "UV_seams": "Body rear meridian and crown/bottom caps; limbs rear meridian + end caps; hands/feet hidden rear pole seam; leaves top perimeter",
+  "UV_skin": {
+    "atlas_border_pixels": 24,
+    "eight_pixel_padding_conflicts": 0,
+    "interior_overlap_pixels": 0,
+    "island_count": 21,
+    "numerical_shared_edge_hits": 1,
+    "occupied_percent": 66.96,
+    "overlap_examples": [],
+    "resolution": 2048,
+    "texel_density_px_per_blender_unit": {
+      "max": 389.95,
+      "median": 351.03,
+      "min": 329.02
+    }
+  },
+  "asset": "ARVEX v0.3A Phase 2 UV and PBR Materials",
+  "blender_version": "4.5.14 LTS",
+  "character_material_count": 10,
+  "character_materials": [
+    "MAT_Body_Strawberry",
+    "MAT_Brow_Trim",
+    "MAT_Catchlight",
+    "MAT_Eye_Sclera_Cream",
+    "MAT_Iris_Olive",
+    "MAT_Leaf_Crown",
+    "MAT_Leaf_Ribs",
+    "MAT_Mouth_Inner",
+    "MAT_Pupil_Gloss",
+    "MAT_Seeds_Warm_Beige"
+  ],
+  "double_sided_policy": "Closed approved meshes use backface culling; leaf undersides have their own real geometry",
+  "geometry_after": {
+    "curve_objects": 0,
+    "mesh_objects": 39,
+    "triangles": 76578,
+    "vertices": 38653
+  },
+  "geometry_before": {
+    "curve_objects": 0,
+    "mesh_objects": 39,
+    "triangles": 76578,
+    "vertices": 38653
+  },
+  "geometry_changes": [],
+  "geometry_hashes": {
+    "Arm_L": "c4d018a6cbec5917f0cd3add61bc47087843f8be5e62642e533f2f06d0fb71ec",
+    "Arm_R": "121c8b2bbd192a9afa2b356c7dd0e27951069b33fa9cf74c4a52e68c358b002f",
+    "Body": "202145da8a5505d6285b90c06fdab22c77960ae4a8af465732ae9fa64a8092bf",
+    "Brow_L": "12a95f87f1c893c574eefb6f985b44cd8218667ea3947366d2acf7967f22f978",
+    "Brow_R": "bdbd2e407124a0c3fa589c6077fedafe4a55d101b161475902465eeb3f9ffd0d",
+    "Catchlight_L": "74de99df6235f0c5f34fc8bc7b85c23151a774f8883185ef972a93691ac1195d",
+    "Catchlight_R": "717a94de3bb21d89a98357920f6ed0ab3fcff85cbf6378dc3241e0b6efe6b614",
+    "Catchlight_Small_L": "23ec43026ce5fbc507cb59b308ea72ba0a8de7c8ed7bb82b7516b5e9f08dcd35",
+    "Catchlight_Small_R": "91bb64be39d837bfad8d9ee6237257e8c579e07c942453c8c6e0eae884ba654f",
+    "CrownLeaf_01": "62769226ea3835d3796dd5007ca3826bf665c3505f9614ccd98f004ddb4ebd9d",
+    "CrownLeaf_02": "fe0ee1cf8a2cec7efc133096664d39bfab6ce0ce8295f211ff2dc7226b4b284b",
+    "CrownLeaf_03": "ede189491ad0371ac769d1fe099276cbb0613040a4a23e12bbc38d95358e2489",
+    "CrownLeaf_04": "73065a3643faf36725d31734af2e461d842012d39e53ca250faaf73348d46fe7",
+    "CrownLeaf_05": "9a821e677a514d082127a1442b1e2d5211e54cf46adb1968b1a6e06d807b6097",
+    "CrownLeaf_06": "d9d2062b7d188edabfeab6e21e5e16b109f0174235b7478bd94b36e3934ff75e",
+    "CrownLeaf_07": "b7e77e9659b15ad2f17d101b4029b6527fb30428e433499ca453c9be1682cf53",
+    "CrownLeaf_08": "db49d5f2997f19c4cfdeed1e612137b9a6f4ff3bc12f8f9476ce49d9a4b7d3e6",
+    "CrownLeaf_09": "dc2f8b325b85dd3e1d2f883fb87c8795c6aa345a3c0da6f150d43ef7e988d5a5",
+    "CrownLeaf_10": "7889929d89c77517b519bd113274f1a6f72643017a8d132c95b57e8df216c9a7",
+    "CrownLeaf_11": "8d84a8366770686535ae7a9b1cab8e906899c73d5c870bed174ccc063ec865b3",
+    "CrownLeaf_12": "dcfd41143867708ab8df3701e73a373235e33c68c17b06dc3751d1a6b413e779",
+    "Eye_L": "7c1fc62af18bf2723027edd64ac769cc33c4bc1b38ab935823faa900b3c017d9",
+    "Eye_R": "9474ac02361764767f468ca4ab45bd5ee06a245ff1a5b1e3cec7588ae238de17",
+    "Eyelid_Trim_L": "25de224dd0b5142381e4a57cccfa2ecbbde18cb95df6773096691b9b3d870a62",
+    "Eyelid_Trim_R": "4943e2f10cd45bf9b75a5421dc4e03f4a635ff18f5a08f644ae861aa6c1bb451",
+    "Foot_L": "468522575f2881d0b24129d75d802c608acb135d7e561d81f53905c4482071b9",
+    "Foot_R": "8fa34fa94a24e57288ef236e602193a6898d53adbf05daad18b18a6f32c0ba2c",
+    "Hand_L": "c96bd806d3d3872898a3830c65cd9c9fa1a8d3b9f7143e2b573f51c5213c8d29",
+    "Hand_R": "58797b2710d7a1b77ab0f7d4fcd6b902094ef8e218217c2ed9cec9ce9eabe786",
+    "Iris_L": "421f81260397384bbb58fbf4dbc2709f38d92670175a320422e12d425db84c04",
+    "Iris_R": "9a3321aa783ee54699b8388c54c00d6b2633ec246ffc2568ce3b06919a101d1b",
+    "Leaf_Crown_Base": "02030ade0e65b5ae9ac90a7c2347cd1c448283717fc25cb4c665712a1233a86c",
+    "Leaf_Ribs": "24ba36a597b5aedff05c41f9219e6a337df4f1a7bc7123c3649361e9c243ab09",
+    "Leg_L": "971c6b937ad637152b9d5aa9e3d77ab9412394559847ce3071e67b3f3191ddf9",
+    "Leg_R": "ab33f9551e6548199abf95a65df1bc0da22558ddcb48e755b3ac933524d542c9",
+    "Mouth": "4983a5b279333db6b6da9ab2f163fe9454d9f5e3faf030927218074bd4279748",
+    "Pupil_L": "60b3dda59941d92371cb9deb9a86ba07bb50918443d6a93c46b30bfa46d8defc",
+    "Pupil_R": "349db95f55a01998e0aa85d0bd1599e2cad708ac8e351b9cbb39ea6e116c9f59",
+    "Seeds": "d97b263b8e16d38b67a49bd29c94cc2d29c3119947165b3f94e851715a9b9e42"
+  },
+  "geometry_validation": {
+    "armatures": [],
+    "character_height": 4.42,
+    "duplicate_vertex_positions": [],
+    "evaluated_counts": {
+      "curve_objects": 0,
+      "mesh_objects": 39,
+      "triangles": 76578,
+      "vertices": 38653
+    },
+    "evaluated_non_manifold_or_open_edges": [],
+    "ground_contact_z": 0.0,
+    "invalid_normals": [],
+    "missing_root_children": [],
+    "non_manifold_or_open_edges": [],
+    "runtime_triangle_target": "30,000-80,000 triangles",
+    "shape_key_objects": [],
+    "transform_issues": [],
+    "triangle_target_met": true
+  },
+  "glTF_normal_scale_support": "Confirmed in bundled Blender 4.5 glTF exporter texture_info.py: constant Normal Map Strength maps to normalTexture.scale",
+  "limitations": [
+    "UV density is averaged per atlas; local angular/area distortion remains on curved shells",
+    "Eye rear projection overlap and shared seeds are deliberate",
+    "Gaze and expression deformation not exercised in this phase",
+    "Native PNGs are not yet GPU-compressed; later runtime KTX2 conversion can reduce memory"
+  ],
+  "missing_textures": [],
+  "normal_map_strengths": {
+    "body": 0.45,
+    "eye": 1,
+    "leaf": 1
+  },
+  "scope": "Human material approval checkpoint; no rig, shape keys, animation or final GLB export",
+  "texel_density_policy": "Density averaged within each atlas; leaf atlas deliberately uses fewer pixels per unit than skin to limit persistent runtime memory",
+  "texture_memory_RGBA8_base_MiB": 52.25,
+  "texture_memory_RGBA8_with_mipmaps_MiB": 69.67,
+  "texture_storage": "External relative //textures PNGs and packed copies; encoded sRGB color and linear scalar/tangent normal maps",
+  "textures": [
+    {
+      "color_space": "sRGB",
+      "disk_bytes": 397005,
+      "file": "arvex_body_basecolor.png",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "color_space": "Non-Color",
+      "disk_bytes": 310072,
+      "file": "arvex_body_roughness.png",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "color_space": "Non-Color",
+      "disk_bytes": 2366252,
+      "file": "arvex_body_normal.png",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "color_space": "sRGB",
+      "disk_bytes": 176496,
+      "file": "arvex_leaf_basecolor.png",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "color_space": "Non-Color",
+      "disk_bytes": 55825,
+      "file": "arvex_leaf_roughness.png",
+      "resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "color_space": "Non-Color",
+      "disk_bytes": 263104,
+      "file": "arvex_leaf_normal.png",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "color_space": "sRGB",
+      "disk_bytes": 522112,
+      "file": "arvex_eye_basecolor.png",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "color_space": "Non-Color",
+      "disk_bytes": 53780,
+      "file": "arvex_eye_roughness.png",
+      "resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "color_space": "Non-Color",
+      "disk_bytes": 43868,
+      "file": "arvex_eye_normal.png",
+      "resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "color_space": "sRGB",
+      "disk_bytes": 46276,
+      "file": "arvex_seed_basecolor.png",
+      "resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "color_space": "Non-Color",
+      "disk_bytes": 2960,
+      "file": "arvex_seed_roughness.png",
+      "resolution": [
+        256,
+        256
+      ]
+    }
+  ],
+  "unsupported_character_nodes": [],
+  "untextured_objects_without_UVs": [
+    "Leaf_Ribs: constant PBR vein material, no texture sampling"
+  ],
+  "wrong_color_spaces": []
+}

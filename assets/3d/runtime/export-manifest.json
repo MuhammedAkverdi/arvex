@@ -1,0 +1,195 @@
+{
+  "source_sha256": "2ea2ce430f6b82bc7e4e136eb36af6a1c5f23376d6b5a05614258e781b083f81",
+  "canonical_untouched": true,
+  "blender": "4.5.14 LTS",
+  "export_mesh_counts": {
+    "vertices": 41233,
+    "triangles": 81610
+  },
+  "source_evaluated_counts": {
+    "vertices": 41233,
+    "triangles": 81610
+  },
+  "deform_bones": [
+    "DEF_Body",
+    "DEF_UpperBody",
+    "DEF_UpperArm_L",
+    "DEF_Forearm_L",
+    "DEF_Hand_L",
+    "DEF_Eye_L",
+    "DEF_Brow_L",
+    "DEF_UpperArm_R",
+    "DEF_Forearm_R",
+    "DEF_Hand_R",
+    "DEF_Eye_R",
+    "DEF_Brow_R",
+    "DEF_Leaf_Master",
+    "DEF_Leaf_A",
+    "DEF_Leaf_B",
+    "DEF_Leaf_C",
+    "DEF_Leaf_D",
+    "DEF_Thigh_L",
+    "DEF_Shin_L",
+    "DEF_Foot_L",
+    "DEF_Thigh_R",
+    "DEF_Shin_R",
+    "DEF_Foot_R"
+  ],
+  "actions": [
+    "ARVEX_Idle",
+    "ARVEX_Listening",
+    "ARVEX_Thinking",
+    "ARVEX_SpeakingBase",
+    "ARVEX_Acknowledge",
+    "ARVEX_BlinkSingle",
+    "ARVEX_BlinkDouble"
+  ],
+  "fixed_topology_morph_objects": [
+    {
+      "object": "Body",
+      "vertices": 11778,
+      "targets": 24,
+      "all_indices_match": true
+    },
+    {
+      "object": "Brow_L",
+      "vertices": 396,
+      "targets": 24,
+      "all_indices_match": true
+    },
+    {
+      "object": "Brow_R",
+      "vertices": 396,
+      "targets": 24,
+      "all_indices_match": true
+    },
+    {
+      "object": "Catchlight_L",
+      "vertices": 114,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Catchlight_R",
+      "vertices": 114,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Catchlight_Small_L",
+      "vertices": 62,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Catchlight_Small_R",
+      "vertices": 62,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eye_L",
+      "vertices": 482,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eye_R",
+      "vertices": 482,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_Crease_L",
+      "vertices": 50,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_Crease_R",
+      "vertices": 50,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_L",
+      "vertices": 482,
+      "targets": 3,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_Lower_L",
+      "vertices": 350,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_Lower_R",
+      "vertices": 350,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_R",
+      "vertices": 482,
+      "targets": 3,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_Trim_L",
+      "vertices": 972,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_Trim_R",
+      "vertices": 972,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_Upper_L",
+      "vertices": 350,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Eyelid_Upper_R",
+      "vertices": 350,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Iris_L",
+      "vertices": 310,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Iris_R",
+      "vertices": 310,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Mouth",
+      "vertices": 400,
+      "targets": 24,
+      "all_indices_match": true
+    },
+    {
+      "object": "Pupil_L",
+      "vertices": 218,
+      "targets": 4,
+      "all_indices_match": true
+    },
+    {
+      "object": "Pupil_R",
+      "vertices": 218,
+      "targets": 4,
+      "all_indices_match": true
+    }
+  ],
+  "mouth_fix": "Frozen neutral angle-selected bevel edges to weights; clamp_overlap false in export copy only. Basis and all targets 400 vertices / 402 polygons; combined targets never reevaluate bevel.",
+  "modifier_order_note": "Subdivision after armature on Body/arms/legs is evaluated before exported linear skinning; interpolated weights retained. Restrained state poses require runtime visual parity review."
+}
